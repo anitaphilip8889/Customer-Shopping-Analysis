@@ -20,7 +20,7 @@ notebook we had freedom to choose the platform whether it be Google Colab, DeepN
 easy accessibility. Lastly as a reminder throughout the whole project it was advised to use markdown, which became very handy for orgainizing and keeping track of what point 
 I was at.
 
-## StAGE 2:
+## STAGE 2:
 For stage 2 of my project, I started by counting the missing values, since I did not have any, I replaced values in 3 columns with NaN. Then each of these values were replaced with the mean value of age while testing different thresholds. Then I decided to save my orignal data as a csv and then my new operations as a seperate csv called "retaile_age_replaced". For the second half of this project, the first plot I did was to divide the payment column based of its three conditions: cash, debit, and credit, and then look at its distribution across my category column. Second plot I added was a line graph using "age" and "average price" which I used a group by to do. For my third plot, the multi-line graph, I compared the averages of three different numerical columns and colored each line. The final plot compared the average price for each category using a bar plot.
 
 ## STAGE 3:
